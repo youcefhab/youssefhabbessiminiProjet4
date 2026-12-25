@@ -1,0 +1,25 @@
+/* ===== Base commune ===== */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; line-height: 1.5; background-color: #f4f6fb; color: #222; }
+header, main, footer { padding: 16px 5%; }
+header, footer { background-color: #243b6b; color: white; }
+h1, h2, h3 { margin: 0 0 8px; }
+section { margin-bottom: 24px; }
+a { color: inherit; }
+ul { padding-left: 20px; }
+button { padding: 10px 16px; border: none; border-radius: 6px; background-color: #3b6fd4; color: white; font-size: 16px; cursor: pointer; }
+button:hover { background-color: #2a55a8; }
+label { display: block; margin-top: 12px; font-weight: bold; }
+input, select, textarea { width: 100%; padding: 8px; font-size: 16px; border: 1px solid #667; border-radius: 6px; }
+.carte { background-color: white; padding: 16px; border: 1px solid #ccd; border-radius: 8px; }
+.erreur { color: #b00020; min-height: 24px; }
+.ok { color: #1b7a3a; min-height: 24px; }
+
+/* ===== Convertisseur ===== */
+main { max-width: 640px; margin: 0 auto; }
+.unites { display: grid; grid-template-columns: 1fr auto 1fr; grid-gap: 12px; align-items: end; }
+.resultat { font-size: 24px; font-weight: bold; color: #243b6b; min-height: 36px; }
+
+@media (max-width: 500px) {
+  .unites { grid-template-columns: 1fr; }
+}
